@@ -611,6 +611,29 @@ or <code>U+202E</code>
 
 <tr>
   <td>
+<p id="summ-req-1-compiler-SOL-2026-1">
+<a href="ethtrust-spec.html#req-1-compiler-SOL-2026-1"><b>[S] Compiler Bug SOL-2026-1</b><b><a href="#summ-req-1-compiler-SOL-2026-1" class="selflink"></a></b><br>
+<a href="ethtrust-spec.html#dfn-tested-code" class="internalDFN" data-link-type="dfn">Tested code</a> that is compiled using the <code>--via-ir</code> option, includes a <code>delete</code> instruction that applies to transient storage,
+and uses either a <code>delete</code> instruction that applies to persistent storage or uses an instruction that clears a variable of the same type in persistent storage
+(such as <code>pop()</code> or replacing an array)
+<em class="rfc2119" title="MUST NOT">MUST NOT</em> use a Solidity compiler version between 0.8.28 and 0.8.33 (inclusive).
+</p>
+</td>
+<td>
+
+<select name="req-1-compiler-SOL-2026-1" id="req-1-compiler-SOL-2026-1">
+<option value="req-1-compiler-SOL-2026-1-NT">Not Tested</option>
+<option value="req-1-compiler-SOL-2026-1-P">Passes</option>
+<option value="req-1-compiler-SOL-2026-1-NA">Not Applicable (Passes)</option>
+<option value="req-1-compiler-SOL-2026-1-INC">Partial, Incomplete (Fails)</option>
+<option value="req-1-compiler-SOL-2026-1-F">Fails</option>
+</select>
+</td>
+<td></td>
+</tr>
+
+<tr>
+  <td>
 <p id="summ-req-1-compiler-SOL-2023-3">
 <a href="ethtrust-spec.html#req-1-compiler-SOL-2023-3"><b>[S] Compiler Bug SOL-2023-3</b><b><a href="#summ-req-1-compiler-SOL-2023-3" class="selflink"></a></b><br>
 <a>Tested code</a> that includes Yul code and uses the <code>verbatim</code> instruction twice, in each case surrounded by identical code,
