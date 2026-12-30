@@ -611,6 +611,27 @@ or <code>U+202E</code>
 
 <tr>
   <td>
+<p id="summ-req-1-compiler-SOL-2026-5">
+<a href="ethtrust-spec.html#req-1-compiler-SOL-2026-5"><b>[S] Compiler Bug SOL-2026-5</b><b><a href="#summ-req-1-compiler-SOL-2026-5" class="selflink"></a></b><br>
+<a href="ethtrust-spec.html#dfn-tested-code" class="internalDFN" data-link-type="dfn">Tested code</a> that is not compiled using the <code>--via-ir</code> option, and applies <code>delete</code> to a single element of a <code>bytes</code> array in memory,
+<em class="rfc2119" title="MUST NOT">MUST NOT</em> use a Solidity compiler version earlier than 0.8.37.
+</p>
+</td>
+<td>
+
+<select name="req-1-compiler-SOL-2026-5" id="req-1-compiler-SOL-2026-5">
+<option value="req-1-compiler-SOL-2026-5-NT">Not Tested</option>
+<option value="req-1-compiler-SOL-2026-5-P">Passes</option>
+<option value="req-1-compiler-SOL-2026-5-NA">Not Applicable (Passes)</option>
+<option value="req-1-compiler-SOL-2026-5-INC">Partial, Incomplete (Fails)</option>
+<option value="req-1-compiler-SOL-2026-5-F">Fails</option>
+</select>
+</td>
+<td></td>
+</tr>
+
+<tr>
+  <td>
 <p id="summ-req-1-compiler-SOL-2023-3">
 <a href="ethtrust-spec.html#req-1-compiler-SOL-2023-3"><b>[S] Compiler Bug SOL-2023-3</b><b><a href="#summ-req-1-compiler-SOL-2023-3" class="selflink"></a></b><br>
 <a>Tested code</a> that includes Yul code and uses the <code>verbatim</code> instruction twice, in each case surrounded by identical code,

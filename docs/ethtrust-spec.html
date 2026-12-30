@@ -1671,6 +1671,19 @@ that the bug cannot be triggered.
 Some bugs were introduced in known Solidity compiler versions,
 while others are known or assumed to have existed in all Solidity compiler versions until they were fixed.
 
+<p id="req-1-compiler-SOL-2026-5">
+<b>[S] Compiler Bug SOL-2026-5</b><br>
+<a>Tested code</a> that is not compiled using the `--via-ir` option, and applies `delete` to a single element of a `bytes` array in memory,
+MUST NOT use a Solidity compiler version earlier than 0.8.37.
+</p>
+
+Until 0.8.37, when code was not compiled via IR, applying `delete` to one element of a `bytes` array in memory cleared the whole 32-byte word
+starting at that element. Up to 31 following bytes of the array were silently set to zero, and if the element was near the end of the array,
+so was the start of the next object in memory. Assigning zero to the element (`b[i] = 0`) is not affected.
+
+See also the [10 September 2026 security alert](https://www.soliditylang.org/blog/2026/09/10/memory-byte-array-element-delete-clears-whole-word-bug/),
+which includes examples of how the bug is triggered, and remediation advice.
+
 <p id="req-1-compiler-SOL-2023-3">
 <b>[S] Compiler Bug SOL-2023-3</b><br>
 <a>Tested code</a> that includes Yul code and uses the `verbatim` instruction twice, in each case surrounded by identical code,
@@ -3544,6 +3557,7 @@ the EEA publication (version 3):
 <section id="sec-change-new">
 <h4>New Requirements and Recommended Good Practices</h4>
 
+- <a href="#req-1-compiler-SOL-2026-5"><b>[S] Compiler Bug SOL-2026-5</b></a>
 - <a href="#req-2-compiler-SOL-2025-1"><b>[M] Compiler Bug SOL-2025-1</b></a>
 
 
